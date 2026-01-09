@@ -1,0 +1,5 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_WALKTHROUGH",
+  "summary":  "Walkthrough of the TOEFL Reading App.\n- Shows landing page and test interface.\n- Confirms sequential question logic (must answer to proceed).\n- Validates timer and section progression.",
+  "updatedAt":  "2026-01-09T07:18:19.818340100Z"
+}

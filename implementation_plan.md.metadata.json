@@ -1,0 +1,5 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary":  "Implementation plan for TOEFL Reading App.\n- Stack: HTML5, CSS3, Vanilla JS.\n- Data Structure: Array of Section objects (Passage + Questions).\n- UI Flow: Welcome -> Section 1 (Reading + Qs) -> Section Review -> Section 2... -> Final Score.\n- Timer: Global 50 min countdown.",
+  "updatedAt":  "2026-01-09T07:07:57.326646800Z"
+}
