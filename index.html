@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,11 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
     <div id="app-container">
@@ -62,8 +66,8 @@
                         <button id="next-section-btn" class="btn-primary">Proceed to Next Section</button>
                     </div>
                 </div>
-                 <!-- Test Complete View (Hidden by default) -->
-                 <div id="test-complete-view" class="hidden">
+                <!-- Test Complete View (Hidden by default) -->
+                <div id="test-complete-view" class="hidden">
                     <h2>Test Completed</h2>
                     <div class="final-score-box">
                         <span class="score-label">Total Score</span>
@@ -94,7 +98,26 @@
     </div>
 
     <!-- Modals -->
-    <div id="start-modal" class="modal-overlay">
+    <!-- Section Selection Modal -->
+    <div id="section-selection-modal" class="modal-overlay">
+        <div class="modal">
+            <h2>TOEFL Practice Test</h2>
+            <p style="margin-bottom: 2rem;">Choose a section to practice:</p>
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <button id="select-reading-btn" class="btn-primary large-btn"
+                    style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    📖 Reading Section
+                </button>
+                <button id="select-structure-btn" class="btn-primary large-btn"
+                    style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    ✍️ Structure Section
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reading Test Instructions Modal -->
+    <div id="start-modal" class="modal-overlay hidden">
         <div class="modal">
             <h2>TOEFL Reading Practice</h2>
             <p>You have <strong>50 minutes</strong> to complete <strong>4 sections</strong>.</p>
@@ -111,4 +134,5 @@
     <script src="data.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>

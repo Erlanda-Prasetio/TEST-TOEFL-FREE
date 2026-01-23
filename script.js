@@ -10,6 +10,9 @@ let currentState = {
 
 // DOM Elements
 const elements = {
+    sectionSelectionModal: document.getElementById('section-selection-modal'),
+    selectReadingBtn: document.getElementById('select-reading-btn'),
+    selectStructureBtn: document.getElementById('select-structure-btn'),
     startModal: document.getElementById('start-modal'),
     startBtn: document.getElementById('start-test-btn'),
     timerDisplay: document.getElementById('timer-display'),
@@ -34,10 +37,22 @@ const elements = {
 };
 
 // --- Initialization ---
+elements.selectReadingBtn.addEventListener('click', selectReading);
+elements.selectStructureBtn.addEventListener('click', selectStructure);
 elements.startBtn.addEventListener('click', startTest);
 elements.nextBtn.addEventListener('click', nextQuestion);
 elements.finishSectionBtn.addEventListener('click', finishSection);
 elements.nextSectionBtn.addEventListener('click', startNextSection);
+
+function selectReading() {
+    elements.sectionSelectionModal.classList.add('hidden');
+    elements.startModal.classList.remove('hidden');
+}
+
+function selectStructure() {
+    window.location.href = 'structure.html';
+}
+
 
 function startTest() {
     elements.startModal.classList.add('hidden');

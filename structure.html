@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEFL Structure Practice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="app-container">
+        <!-- Header / Timer -->
+        <header class="app-header">
+            <div class="header-left">
+                <h1>TOEFL Structure Section</h1>
+                <span id="section-indicator">Question 1 of 40</span>
+            </div>
+            <div class="timer-container">
+                <span class="timer-icon">⏱</span>
+                <span id="timer-display">40:00</span>
+            </div>
+            <div class="header-right">
+                <button id="visual-mode-toggle" class="btn-secondary" title="Toggle Light/Dark">🌙</button>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="structure-main-view">
+            <!-- Question Container -->
+            <section class="structure-question-pane" id="question-pane">
+                <div class="question-container" id="question-container">
+                    <div class="question-header">
+                        <span class="question-number">Question <span id="current-q-num">1</span> of 40</span>
+                    </div>
+                    <div class="question-body">
+                        <p id="question-text" class="question-text">Question text goes here...</p>
+                        <div id="options-container" class="options-list">
+                            <!-- Options injected via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Complete View (Hidden by default) -->
+                <div id="test-complete-view" class="hidden">
+                    <h2>Test Completed</h2>
+                    <div class="final-score-box">
+                        <span class="score-label">Total Score</span>
+                        <span id="final-score-display" class="score-value">0/40</span>
+                    </div>
+                    <p id="final-message">Congratulations!</p>
+
+                    <!-- Detailed Results -->
+                    <div id="detailed-results" class="detailed-results">
+                        <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Detailed Results</h3>
+                        <div id="results-list" class="summary-list"></div>
+                    </div>
+
+                    <button onclick="location.reload()" class="btn-secondary" style="margin-top: 2rem;">Restart
+                        Test</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer / Navigation -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div class="nav-controls">
+                    <span id="status-msg" class="status-msg"></span>
+                    <button id="next-btn" class="btn-primary" disabled>Next Question</button>
+                    <button id="finish-test-btn" class="btn-primary hidden">Finish Test</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Start Modal -->
+    <div id="start-modal" class="modal-overlay">
+        <div class="modal">
+            <h2>TOEFL Structure Practice</h2>
+            <p>You have <strong>40 minutes</strong> to complete <strong>40 questions</strong>.</p>
+            <ul>
+                <li>Each question tests grammar and sentence structure.</li>
+                <li>You must answer a question to proceed.</li>
+                <li>You cannot return to previous questions once answered.</li>
+                <li>Results will be shown after completing all 40 questions.</li>
+            </ul>
+            <button id="start-test-btn" class="btn-primary large-btn">Start Test</button>
+        </div>
+    </div>
+
+    <script src="structure-data.js"></script>
+    <script src="structure-script.js"></script>
+</body>
+
+</html>
